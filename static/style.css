@@ -1,0 +1,60 @@
+/* Styling for the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Styling for the container */
+.container {
+    width: 300px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Styling for the form elements */
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Styling for the result section */
+#result {
+    margin-top: 20px;
+}
+
+#copyButton {
+    margin-left: 10px;
+    background-color: #28a745;
+}
+
+#copyButton:hover {
+    background-color: #218838;
+}
+
+#passwordDisplay {
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 10px;
+}
